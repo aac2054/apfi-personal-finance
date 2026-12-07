@@ -1,0 +1,22 @@
+flowchart LR
+  U(["User<br/>chat · voice · web app"]):::user
+  O{{"Orchestrator<br/>intent classifier<br/>(+ local LLM if unsure)"}}:::orch
+  I["1 · Ingestion Agent<br/>clean · de-duplicate<br/>categorise + memory"]:::agent
+  A["2 · Advisor Agent<br/>trends · unusual spend<br/>next-month forecast"]:::agent
+  N["3 · Analysis Agent<br/>limits · goals<br/>early warning · safe-to-spend"]:::agent
+  B["4 · Budget Agent<br/>plain-language advice<br/>(LLM rewrite + checks)"]:::agent
+  D[("Tools & data layer<br/>SQLite · trained models · traces")]:::data
+  U -- "question, voice or CSV" --> O
+  O -- "route + plan" --> I
+  I -- "clean, categorised<br/>transactions" --> A
+  A -- "trends, anomalies,<br/>forecast" --> N
+  N -- "alerts, limits,<br/>goal status" --> B
+  B -- "advice + safe-to-spend" --> U
+  I -. "low-confidence rows" .-> U
+  I <-.-> D
+  N <-.-> D
+  O -.-> D
+  classDef user fill:#E8F3F1,stroke:#0F766E,color:#14213D
+  classDef orch fill:#14213D,stroke:#14213D,color:#ffffff
+  classDef agent fill:#ffffff,stroke:#0F766E,stroke-width:2px,color:#14213D
+  classDef data fill:#F4F7F9,stroke:#5B6B82,color:#14213D
