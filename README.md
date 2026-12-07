@@ -32,15 +32,15 @@ User (chat · voice · app)            voice → Whisper-tiny speech-to-text (lo
 | Folder | What goes there |
 |---|---|
 | `data/raw/` | Downloaded datasets (git-ignored) |
-| `data/processed/` | Cleaned splits, label maps |
+| `data/processed/` | Cleaned splits (created by `prepare_data.py`, git-ignored) |
 | `data/synthetic/` | Generated user ledger with planted anomalies |
 | `notebooks/` | EDA, baseline, training, evaluation (run in Google Colab) |
 | `agents/` | Agent classes and the orchestrator |
 | `models/` | Trained models (categoriser, anomaly, forecaster, intent, limit recommender, overspend risk); `models/llm/` = local Qwen2.5-0.5B-Instruct + Whisper-tiny |
 | `results/` | Metrics JSON, charts, use-case trace, UI screenshots |
 | `app/` | Streamlit user interface |
-| `docs/` | Brief summary, plan, professor pitch, report notes |
-| `scripts/` | Data download and helper scripts |
+| `docs/` | Brief summary, results notes, report outline, workflow diagram |
+| `scripts/` | Data preparation, training, evaluation and download scripts |
 
 ## Run the app
 
@@ -85,13 +85,17 @@ The raw Hugging Face datasets are not stored in the repository: download them as
 | Duplicate detection F1 | 0.00 | 1.00 |
 | Unusual-spend F1 | 0.46 | 0.80 |
 | Monthly forecast MAPE | 25.4% | 18.1% |
-| Intent routing accuracy | 0.44 | 0.94 |
+| Suggested limits, unseen users (pinball loss) | 11.6 | 9.11 |
+| Overspend early warning, unseen users (ROC-AUC) | 0.61 | 0.85 |
+| Orchestrator routing, 40 unseen phrases (accuracy) | 0.375 | 0.95 |
+| Budget advice: sentences changing meaning (per answer) | 3.3 (unchecked LLM) | 0 |
 
 Full write-up: `docs/results_for_report.md`.
 
 ## Docs
 
-- `docs/coursework_brief.md` — what the brief asks for and how marks map to our work
-- `docs/plan.md` — stages and day-by-day plan to 16 December
-- `docs/professor_pitch.md` — how to explain the project to the module leader
+- `docs/coursework_brief.md` — what the brief asks for and how marks map to the work
+- `docs/results_for_report.md` — all results, mapped to the marking scheme
+- `docs/report_outline.md` — report structure and evidence per section
+- `docs/workflow.png` / `docs/workflow.mmd` — workflow diagram
 - `data/README.md` — dataset cards
