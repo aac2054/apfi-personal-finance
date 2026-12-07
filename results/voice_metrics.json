@@ -1,0 +1,228 @@
+{
+  "clips": 24,
+  "voices": [
+    "en-gb",
+    "en-us"
+  ],
+  "mean_wer": 0.123,
+  "intent_accuracy_from_speech": 1.0,
+  "amount_extraction_accuracy": 1.0,
+  "rows": [
+    {
+      "voice": "en-gb",
+      "spoken": "Can I afford a jacket for 150 pounds?",
+      "transcript": "Can I afford a jacket for one hundred and fifty pounds?",
+      "wer": 0.5,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Review my November spending",
+      "transcript": "Review my November spending.",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "How is my emergency fund goal?",
+      "transcript": "How is my emergency fund goal?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Upload my bank statement",
+      "transcript": "upload my bank statement.",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Is it okay to spend 40 pounds on dinner?",
+      "transcript": "It's okay to spend 40 pounds on dinner.",
+      "wer": 0.222,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Where did my money go this month?",
+      "transcript": "Where did my money go this month?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Am I on track to save for a laptop?",
+      "transcript": "I'm on track to save for the laptop.",
+      "wer": 0.333,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Should I buy concert tickets for 85 pounds?",
+      "transcript": "Short eye my concert tickets for 85 pounds.",
+      "wer": 0.375,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Give me a summary of my spending",
+      "transcript": "Give me a summary of my spending.",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Import these transactions",
+      "transcript": "import these transactions.",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "How much more do I need for my holiday goal?",
+      "transcript": "How much more do I need for my holiday goals?",
+      "wer": 0.1,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-gb",
+      "spoken": "Can I spend 200 pounds on a new phone?",
+      "transcript": "Can I spend 200 pounds on a new phone?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Can I afford a jacket for 150 pounds?",
+      "transcript": "Can I afford a jacket for \u00a3150?",
+      "wer": 0.125,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Review my November spending",
+      "transcript": "Review my November standing.",
+      "wer": 0.25,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "How is my emergency fund goal?",
+      "transcript": "How is my emergency fund goal?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Upload my bank statement",
+      "transcript": "I upload my bank statement.",
+      "wer": 0.25,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Is it okay to spend 40 pounds on dinner?",
+      "transcript": "Is it okay to spend 40 pounds on dinner?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Where did my money go this month?",
+      "transcript": "Where did my money go this month?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Am I on track to save for a laptop?",
+      "transcript": "and my own track to save for the laptop.",
+      "wer": 0.444,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Should I buy concert tickets for 85 pounds?",
+      "transcript": "Should I buy concert tickets for 85 pounds?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Give me a summary of my spending",
+      "transcript": "Give me a summary of my standing.",
+      "wer": 0.143,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Import these transactions",
+      "transcript": "import these transactions.",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "How much more do I need for my holiday goal?",
+      "transcript": "How much more do I need for my holiday goal?",
+      "wer": 0.0,
+      "intent_ok": true,
+      "amount_ok": null,
+      "decided_by": "trained classifier"
+    },
+    {
+      "voice": "en-us",
+      "spoken": "Can I spend 200 pounds on a new phone?",
+      "transcript": "Can I spend two hundred pounds on a new phone?",
+      "wer": 0.222,
+      "intent_ok": true,
+      "amount_ok": true,
+      "decided_by": "trained classifier"
+    }
+  ]
+}

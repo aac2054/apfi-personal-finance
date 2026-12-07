@@ -1,0 +1,17 @@
+{
+  "test_rows": 467,
+  "memory_merchants": 36,
+  "memory_coverage": 0.996,
+  "global_model": {
+    "accuracy": 0.6617,
+    "macro_f1": 0.6161
+  },
+  "global_plus_memory": {
+    "accuracy": 0.9957,
+    "macro_f1": 0.9987
+  },
+  "baseline_keywords": {
+    "accuracy": 0.8373,
+    "macro_f1": 0.6944
+  }
+}

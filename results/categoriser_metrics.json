@@ -1,0 +1,325 @@
+{
+  "baseline": {
+    "val": {
+      "accuracy": 0.2392,
+      "macro_f1": 0.3001,
+      "unmatched_rate": 0.5227
+    },
+    "test": {
+      "accuracy": 0.24,
+      "macro_f1": 0.2999,
+      "unmatched_rate": 0.5231
+    },
+    "external": {
+      "accuracy": 0.3153,
+      "macro_f1": 0.3615,
+      "unmatched_rate": 0.6234
+    }
+  },
+  "candidates": {
+    "complement_nb": {
+      "accuracy": 0.9826,
+      "macro_f1": 0.9827,
+      "train_seconds": 3.3
+    },
+    "linear_svc": {
+      "accuracy": 0.9865,
+      "macro_f1": 0.9865,
+      "train_seconds": 77.8
+    },
+    "logistic_regression": {
+      "accuracy": 0.9863,
+      "macro_f1": 0.9863,
+      "train_seconds": 81.5
+    }
+  },
+  "selected_model": "linear_svc",
+  "latency_ms_per_txn": 0.065,
+  "test": {
+    "accuracy": 0.9868,
+    "macro_f1": 0.9868
+  },
+  "external": {
+    "accuracy": 0.5058,
+    "macro_f1": 0.4148
+  },
+  "test_report": {
+    "Charity & Donations": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4439.0
+    },
+    "Entertainment & Recreation": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4554.0
+    },
+    "Financial Services": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4534.0
+    },
+    "Food & Dining": {
+      "precision": 0.9970949720670391,
+      "recall": 0.9856417053236138,
+      "f1-score": 0.9913352588313709,
+      "support": 4527.0
+    },
+    "Government & Legal": {
+      "precision": 0.986936936936937,
+      "recall": 0.9718341095586605,
+      "f1-score": 0.9793272991395686,
+      "support": 4509.0
+    },
+    "Healthcare & Medical": {
+      "precision": 0.9628577670963513,
+      "recall": 0.9786808794137242,
+      "f1-score": 0.970704845814978,
+      "support": 4503.0
+    },
+    "Income": {
+      "precision": 0.9849944008958567,
+      "recall": 0.9934492884571945,
+      "f1-score": 0.9892037786774629,
+      "support": 4427.0
+    },
+    "Shopping & Retail": {
+      "precision": 0.9509977827050998,
+      "recall": 0.9528993556987336,
+      "f1-score": 0.9519476195760737,
+      "support": 4501.0
+    },
+    "Transportation": {
+      "precision": 0.9982202447163515,
+      "recall": 0.9870215574131104,
+      "f1-score": 0.9925893153412233,
+      "support": 4546.0
+    },
+    "Utilities & Services": {
+      "precision": 0.9869208601197074,
+      "recall": 0.9982062780269059,
+      "f1-score": 0.9925314903578196,
+      "support": 4460.0
+    },
+    "accuracy": 0.9867555555555556,
+    "macro avg": {
+      "precision": 0.9868022964537342,
+      "recall": 0.9867733173891942,
+      "f1-score": 0.9867639607738496,
+      "support": 45000.0
+    },
+    "weighted avg": {
+      "precision": 0.9868285247503786,
+      "recall": 0.9867555555555556,
+      "f1-score": 0.9867681837268641,
+      "support": 45000.0
+    }
+  },
+  "external_report": {
+    "Charity & Donations": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "Entertainment & Recreation": {
+      "precision": 0.3632019115890084,
+      "recall": 0.43243243243243246,
+      "f1-score": 0.3948051948051948,
+      "support": 703.0
+    },
+    "Financial Services": {
+      "precision": 0.6876590330788804,
+      "recall": 0.551530612244898,
+      "f1-score": 0.6121177802944507,
+      "support": 1960.0
+    },
+    "Food & Dining": {
+      "precision": 0.5738705738705738,
+      "recall": 0.5181918412348401,
+      "f1-score": 0.544611819235226,
+      "support": 1814.0
+    },
+    "Government & Legal": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "Healthcare & Medical": {
+      "precision": 0.8983364140480592,
+      "recall": 0.6105527638190955,
+      "f1-score": 0.7270007479431563,
+      "support": 796.0
+    },
+    "Income": {
+      "precision": 0.31893687707641194,
+      "recall": 0.3132137030995106,
+      "f1-score": 0.3160493827160494,
+      "support": 613.0
+    },
+    "Shopping & Retail": {
+      "precision": 0.521823472356935,
+      "recall": 0.5385385385385385,
+      "f1-score": 0.5300492610837438,
+      "support": 999.0
+    },
+    "Transportation": {
+      "precision": 0.44103547459252157,
+      "recall": 0.5355064027939465,
+      "f1-score": 0.48370136698212407,
+      "support": 859.0
+    },
+    "Utilities & Services": {
+      "precision": 0.8071428571428572,
+      "recall": 0.4055023923444976,
+      "f1-score": 0.5398089171974523,
+      "support": 836.0
+    },
+    "accuracy": 0.5058275058275058,
+    "macro avg": {
+      "precision": 0.46120066137552473,
+      "recall": 0.3905468686507759,
+      "f1-score": 0.4148144470257398,
+      "support": 8580.0
+    },
+    "weighted avg": {
+      "precision": 0.5978613649235405,
+      "recall": 0.5058275058275058,
+      "f1-score": 0.5400879427998765,
+      "support": 8580.0
+    }
+  },
+  "adaptive": {
+    "adapt_rows": 2574,
+    "external_holdout_rows": 6006,
+    "adapt_weight": 5.0,
+    "base_lr": {
+      "in_domain_test": {
+        "accuracy": 0.9864,
+        "macro_f1": 0.9864
+      },
+      "external_holdout": {
+        "accuracy": 0.4957,
+        "macro_f1": 0.4064
+      },
+      "synthetic_ledger": {
+        "accuracy": 0.7376,
+        "macro_f1": 0.5546
+      }
+    },
+    "adapted_lr": {
+      "in_domain_test": {
+        "accuracy": 0.9864,
+        "macro_f1": 0.9864
+      },
+      "external_holdout": {
+        "accuracy": 0.9697,
+        "macro_f1": 0.9705
+      },
+      "synthetic_ledger": {
+        "accuracy": 0.5779,
+        "macro_f1": 0.5377
+      }
+    },
+    "learning_curve_external_f1_by_corrections": {
+      "0": 0.4064,
+      "429": 0.6536,
+      "858": 0.7812,
+      "1716": 0.9478,
+      "2574": 0.9706
+    },
+    "confidence_analysis": {
+      ">=0.5": {
+        "share": 0.985,
+        "accuracy": 0.978
+      },
+      ">=0.7": {
+        "share": 0.953,
+        "accuracy": 0.984
+      },
+      ">=0.9": {
+        "share": 0.872,
+        "accuracy": 0.997
+      }
+    },
+    "adapted_external_report": {
+      "Entertainment & Recreation": {
+        "precision": 0.9742063492063492,
+        "recall": 0.9979674796747967,
+        "f1-score": 0.9859437751004017,
+        "support": 492.0
+      },
+      "Financial Services": {
+        "precision": 0.993421052631579,
+        "recall": 0.9905247813411079,
+        "f1-score": 0.9919708029197081,
+        "support": 1372.0
+      },
+      "Food & Dining": {
+        "precision": 0.9407294832826748,
+        "recall": 0.9748031496062992,
+        "f1-score": 0.9574632637277649,
+        "support": 1270.0
+      },
+      "Healthcare & Medical": {
+        "precision": 0.983754512635379,
+        "recall": 0.9784560143626571,
+        "f1-score": 0.9810981098109811,
+        "support": 557.0
+      },
+      "Income": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 429.0
+      },
+      "Shopping & Retail": {
+        "precision": 0.9282511210762332,
+        "recall": 0.8871428571428571,
+        "f1-score": 0.9072315558802045,
+        "support": 700.0
+      },
+      "Transportation": {
+        "precision": 0.9790209790209791,
+        "recall": 0.9317803660565723,
+        "f1-score": 0.9548167092924126,
+        "support": 601.0
+      },
+      "Utilities & Services": {
+        "precision": 0.9781144781144782,
+        "recall": 0.9931623931623932,
+        "f1-score": 0.9855810008481765,
+        "support": 585.0
+      },
+      "accuracy": 0.9696969696969697,
+      "macro avg": {
+        "precision": 0.972187246995959,
+        "recall": 0.9692296301683354,
+        "f1-score": 0.9705131521974562,
+        "support": 6006.0
+      },
+      "weighted avg": {
+        "precision": 0.9697511285662497,
+        "recall": 0.9696969696969697,
+        "f1-score": 0.9695288191727075,
+        "support": 6006.0
+      }
+    }
+  },
+  "deployed_model": "adapted_lr (logistic regression, word+char TF-IDF, domain-adapted)",
+  "deployed_refit_check": {
+    "sklearn_version": "1.7.2",
+    "in_domain_test": {
+      "accuracy": 0.9866,
+      "macro_f1": 0.9866
+    },
+    "external_holdout": {
+      "accuracy": 0.9672,
+      "macro_f1": 0.9686
+    }
+  }
+}

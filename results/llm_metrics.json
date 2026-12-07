@@ -1,0 +1,112 @@
+{
+  "routing": {
+    "keyword_router": {
+      "accuracy": 0.375,
+      "ms_per_request": 0.0
+    },
+    "trained_classifier": {
+      "accuracy": 0.9,
+      "ms_per_request": 1.2
+    },
+    "local_llm_zero_shot": {
+      "accuracy": 0.375,
+      "ms_per_request": 999.2
+    },
+    "hybrid (agent)": {
+      "accuracy": 0.95,
+      "ms_per_request": 99.6
+    },
+    "hybrid_llm_calls": 5,
+    "test_phrases": 40,
+    "errors_hybrid": [
+      [
+        "is buying a \u00a3300 bike sensible this month",
+        "can_i_afford",
+        "review_month"
+      ],
+      [
+        "when do I hit my \u00a32000 target",
+        "goal_status",
+        "can_i_afford"
+      ]
+    ]
+  },
+  "budget_advice": {
+    "summary": [
+      {
+        "generator": "llm_checked (agent)",
+        "scenarios": 15,
+        "numeric_faithfulness": 1.0,
+        "sentences_failing_checks": 0.0,
+        "flesch_reading_ease": 67.993,
+        "words": 60.8,
+        "seconds": 14.254
+      },
+      {
+        "generator": "llm_unchecked",
+        "scenarios": 15,
+        "numeric_faithfulness": 1.0,
+        "sentences_failing_checks": 3.333,
+        "flesch_reading_ease": 63.76,
+        "words": 59.467,
+        "seconds": 14.254
+      },
+      {
+        "generator": "template",
+        "scenarios": 15,
+        "numeric_faithfulness": 1.0,
+        "sentences_failing_checks": 0.0,
+        "flesch_reading_ease": 68.067,
+        "words": 60.533,
+        "seconds": 0.0
+      }
+    ],
+    "rewrites_total": 60,
+    "rewrite_acceptance_rate": 0.167,
+    "rejection_reasons": {
+      "dropped meaning-changing word": 11,
+      "meaning drifted (low word overlap)": 30,
+      "numbers changed": 4,
+      "added meaning-changing word": 5,
+      "ok": 10
+    },
+    "examples": [
+      {
+        "fact": "Entertainment & Recreation is over its limit: \u00a3111 spent against \u00a390.",
+        "rewrite": "Entertainment & Recreation is at capacity: \u00a3111 spent on \u00a390.",
+        "accepted": false,
+        "reason": "dropped meaning-changing word: over"
+      },
+      {
+        "fact": "Spending \u00a3120 on a jacket looks affordable: safe-to-spend goes from \u00a3848 to \u00a3728.",
+        "rewrite": "It's okay to spend \u00a3120 on a jacket; it looks like you can afford it. Safe-to-spend has gone up from \u00a3848 to \u00a3728.",
+        "accepted": false,
+        "reason": "added meaning-changing word: up"
+      },
+      {
+        "fact": "Emergency fund: \u00a3900 of \u00a32,000 saved; it needs \u00a3157/month \u2014 on track.",
+        "rewrite": "Emergency fund: \u00a3900 of \u00a32,000 saved; it needs \u00a3157 monthly to stay on track.",
+        "accepted": true,
+        "reason": "ok"
+      },
+      {
+        "fact": "After bills, typical spending and goal savings, about \u00a3848 is safe to spend next month.",
+        "rewrite": "Next month, you can safely allocate around \u00a3848 towards your bills, savings, and goals.",
+        "accepted": false,
+        "reason": "meaning drifted (low word overlap)"
+      },
+      {
+        "fact": "Emergency fund: \u00a3900 of \u00a32,000 saved; it needs \u00a3157/month \u2014 on track.",
+        "rewrite": "Emergency fund: \u00a3900 of \u00a32,000 saved; it needs \u00a3157 monthly to stay on track.",
+        "accepted": true,
+        "reason": "ok"
+      },
+      {
+        "fact": "Shopping & Retail is over its limit: \u00a31,808 spent against \u00a3240.",
+        "rewrite": "Shopping & Retail has reached its budget; spent \u00a31,808 but should have spent \u00a3240 instead.",
+        "accepted": false,
+        "reason": "dropped meaning-changing word: over"
+      }
+    ]
+  }
+}

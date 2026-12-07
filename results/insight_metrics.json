@@ -1,0 +1,126 @@
+{
+  "deduplication": {
+    "baseline_exact_match": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "flagged": 1,
+      "actual": 39
+    },
+    "fuzzy_window_agent": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "flagged": 39,
+      "actual": 39
+    }
+  },
+  "anomaly": {
+    "split_rows": {
+      "train": 889,
+      "val": 448,
+      "test": 430
+    },
+    "val_tuning": {
+      "0.01": {
+        "precision": 1.0,
+        "recall": 0.273,
+        "f1": 0.429,
+        "flagged": 3,
+        "actual": 11
+      },
+      "0.02": {
+        "precision": 1.0,
+        "recall": 0.455,
+        "f1": 0.625,
+        "flagged": 5,
+        "actual": 11
+      },
+      "0.03": {
+        "precision": 0.875,
+        "recall": 0.636,
+        "f1": 0.737,
+        "flagged": 8,
+        "actual": 11
+      },
+      "0.04": {
+        "precision": 0.692,
+        "recall": 0.818,
+        "f1": 0.75,
+        "flagged": 13,
+        "actual": 11
+      },
+      "0.05": {
+        "precision": 0.478,
+        "recall": 1.0,
+        "f1": 0.647,
+        "flagged": 23,
+        "actual": 11
+      }
+    },
+    "selected_contamination": 0.04,
+    "isolation_forest_test": {
+      "precision": 0.75,
+      "recall": 0.706,
+      "f1": 0.727,
+      "flagged": 16,
+      "actual": 17
+    },
+    "hybrid_iforest_or_merchant_ratio_test": {
+      "precision": 0.778,
+      "recall": 0.824,
+      "f1": 0.8,
+      "flagged": 18,
+      "actual": 17
+    },
+    "baseline_fixed_over_100_test": {
+      "precision": 1.0,
+      "recall": 0.294,
+      "f1": 0.455,
+      "flagged": 5,
+      "actual": 17
+    },
+    "baseline_zscore_gt3_test": {
+      "precision": 0.7,
+      "recall": 0.824,
+      "f1": 0.757,
+      "flagged": 20,
+      "actual": 17
+    }
+  },
+  "forecast": {
+    "test_weeks": 16,
+    "series": 7,
+    "note": "discretionary spend, anomalies removed",
+    "monthly_total_holdout_6m": {
+      "naive": {
+        "MAE_gbp": 152.4,
+        "MAPE_pct": 25.4
+      },
+      "mean3": {
+        "MAE_gbp": 116.6,
+        "MAPE_pct": 18.7
+      },
+      "holt": {
+        "MAE_gbp": 103.2,
+        "MAPE_pct": 18.1
+      }
+    },
+    "naive_last_week": {
+      "MAE_gbp": 14.46,
+      "WAPE_pct": 69.8
+    },
+    "moving_avg_4w": {
+      "MAE_gbp": 12.24,
+      "WAPE_pct": 59.1
+    },
+    "gradient_boosting": {
+      "MAE_gbp": 12.65,
+      "WAPE_pct": 61.1
+    },
+    "holt_winters": {
+      "MAE_gbp": 11.51,
+      "WAPE_pct": 55.6
+    }
+  }
+}

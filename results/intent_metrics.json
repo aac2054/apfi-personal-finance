@@ -1,0 +1,67 @@
+{
+  "baseline_keyword_router_accuracy": 0.375,
+  "train_examples": 156,
+  "test_paraphrases": 40,
+  "test_accuracy": 0.9,
+  "errors": [
+    [
+      "I've got my HSBC export, please take it",
+      "record",
+      "review_month"
+    ],
+    [
+      "I exported my Monzo history",
+      "record",
+      "review_month"
+    ],
+    [
+      "is buying a \u00a3300 bike sensible this month",
+      "can_i_afford",
+      "review_month"
+    ],
+    [
+      "when do I hit my \u00a32000 target",
+      "goal_status",
+      "can_i_afford"
+    ]
+  ],
+  "report": {
+    "can_i_afford": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 9.0
+    },
+    "goal_status": {
+      "precision": 1.0,
+      "recall": 0.9,
+      "f1-score": 0.9473684210526315,
+      "support": 10.0
+    },
+    "record": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 10.0
+    },
+    "review_month": {
+      "precision": 0.7857142857142857,
+      "recall": 1.0,
+      "f1-score": 0.88,
+      "support": 11.0
+    },
+    "accuracy": 0.9,
+    "macro avg": {
+      "precision": 0.9186507936507936,
+      "recall": 0.8972222222222221,
+      "f1-score": 0.9012865497076022,
+      "support": 40.0
+    },
+    "weighted avg": {
+      "precision": 0.9160714285714284,
+      "recall": 0.9,
+      "f1-score": 0.9010643274853802,
+      "support": 40.0
+    }
+  }
+}

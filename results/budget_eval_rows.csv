@@ -1,0 +1,46 @@
+scenario,generator,all_numbers_supported,sentences_failing_checks,flesch_reading_ease,words,seconds
+user_20 | Review my November spending,template,True,0,57.7,108,0.0
+user_20 | Review my November spending,llm_unchecked,True,7,48.2,101,22.5
+user_20 | Review my November spending,llm_checked (agent),True,0,57.7,108,22.5
+user_20 | Can I afford a £120 jacket?,template,True,0,76.6,40,0.0
+user_20 | Can I afford a £120 jacket?,llm_unchecked,True,2,83.3,51,13.08
+user_20 | Can I afford a £120 jacket?,llm_checked (agent),True,0,75.4,42,13.08
+user_20 | How is my emergency fund goal?,template,True,0,73.8,27,0.0
+user_20 | How is my emergency fund goal?,llm_unchecked,True,1,67.8,28,7.53
+user_20 | How is my emergency fund goal?,llm_checked (agent),True,0,72.3,29,7.53
+user_21 | Review my November spending,template,True,0,59.8,113,0.0
+user_21 | Review my November spending,llm_unchecked,True,7,50.5,115,24.96
+user_21 | Review my November spending,llm_checked (agent),True,0,59.8,113,24.96
+user_21 | Can I afford a £120 jacket?,template,True,0,73.4,39,0.0
+user_21 | Can I afford a £120 jacket?,llm_unchecked,True,2,82.2,48,12.87
+user_21 | Can I afford a £120 jacket?,llm_checked (agent),True,0,73.4,39,12.87
+user_21 | How is my emergency fund goal?,template,True,0,68.8,26,0.0
+user_21 | How is my emergency fund goal?,llm_unchecked,True,1,63.2,25,7.09
+user_21 | How is my emergency fund goal?,llm_checked (agent),True,0,68.8,26,7.09
+user_22 | Review my November spending,template,True,0,48.6,108,0.0
+user_22 | Review my November spending,llm_unchecked,True,7,42.5,103,22.55
+user_22 | Review my November spending,llm_checked (agent),True,0,48.6,108,22.55
+user_22 | Can I afford a £120 jacket?,template,True,0,76.6,40,0.0
+user_22 | Can I afford a £120 jacket?,llm_unchecked,True,2,71.2,47,12.46
+user_22 | Can I afford a £120 jacket?,llm_checked (agent),True,0,76.6,40,12.46
+user_22 | How is my emergency fund goal?,template,True,0,73.8,27,0.0
+user_22 | How is my emergency fund goal?,llm_unchecked,True,1,68.8,26,7.11
+user_22 | How is my emergency fund goal?,llm_checked (agent),True,0,73.8,27,7.11
+user_23 | Review my November spending,template,True,0,56.7,128,0.0
+user_23 | Review my November spending,llm_unchecked,True,7,50.1,110,24.52
+user_23 | Review my November spending,llm_checked (agent),True,0,56.7,128,24.52
+user_23 | Can I afford a £120 jacket?,template,True,0,75.4,42,0.0
+user_23 | Can I afford a £120 jacket?,llm_unchecked,True,2,66.1,32,7.79
+user_23 | Can I afford a £120 jacket?,llm_checked (agent),True,0,75.4,42,7.79
+user_23 | How is my emergency fund goal?,template,True,0,68.8,26,0.0
+user_23 | How is my emergency fund goal?,llm_unchecked,True,1,61.4,22,5.82
+user_23 | How is my emergency fund goal?,llm_checked (agent),True,0,68.8,26,5.82
+user_24 | Review my November spending,template,True,0,60.6,117,0.0
+user_24 | Review my November spending,llm_unchecked,True,7,45.6,115,26.7
+user_24 | Review my November spending,llm_checked (agent),True,0,60.6,117,26.7
+user_24 | Can I afford a £120 jacket?,template,True,0,76.6,40,0.0
+user_24 | Can I afford a £120 jacket?,llm_unchecked,True,2,85.7,46,12.26
+user_24 | Can I afford a £120 jacket?,llm_checked (agent),True,0,77.2,40,12.26
+user_24 | How is my emergency fund goal?,template,True,0,73.8,27,0.0
+user_24 | How is my emergency fund goal?,llm_unchecked,True,1,69.8,23,6.57
+user_24 | How is my emergency fund goal?,llm_checked (agent),True,0,74.8,27,6.57

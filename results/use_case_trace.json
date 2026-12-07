@@ -1,0 +1,714 @@
+[
+  {
+    "agent": "orchestrator",
+    "intent": "review_month",
+    "intent_confidence": 0.976,
+    "decided_by": "trained classifier",
+    "plan": [
+      "ingestion",
+      "advisor",
+      "analysis",
+      "budget"
+    ],
+    "extracted": {
+      "amount": null,
+      "item": null
+    },
+    "output": null
+  },
+  {
+    "agent": "ingestion",
+    "input_keys": [
+      "statement",
+      "history"
+    ],
+    "output": {
+      "transactions": {
+        "rows": 75,
+        "preview": [
+          {
+            "index": "0",
+            "date": "2026-11-01",
+            "description": "TESCO STORE 9872",
+            "amount": "-20.42",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Food & Dining",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False"
+          },
+          {
+            "index": "1",
+            "date": "2026-11-01",
+            "description": "COSTA COFFEE 2284 LONDON",
+            "amount": "-3.29",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Food & Dining",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False"
+          },
+          {
+            "index": "2",
+            "date": "2026-11-01",
+            "description": "RENT PAYMENT CLUBB CLOSE",
+            "amount": "-793.13",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Utilities & Services",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False"
+          },
+          {
+            "index": "3",
+            "date": "2026-11-02",
+            "description": "TfL Contactless 1729",
+            "amount": "-3.64",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Transportation",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False"
+          },
+          {
+            "index": "4",
+            "date": "2026-11-03",
+            "description": "Deliveroo *Order 4944",
+            "amount": "-19.66",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Food & Dining",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False"
+          }
+        ]
+      },
+      "removed_duplicates": {
+        "rows": 1,
+        "preview": [
+          {
+            "index": "75",
+            "date": "2026-12-01",
+            "description": "PRET A MANGER 4615 PENDING",
+            "amount": "-2.57",
+            "duplicate_of": "74.0",
+            "is_duplicate": "True",
+            "category": "Food & Dining",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False"
+          }
+        ]
+      },
+      "rows_in": 76,
+      "invalid_rows": 0,
+      "duplicates_removed": 1,
+      "rows_out": 75,
+      "needs_review": 0,
+      "mean_confidence": 1.0
+    },
+    "confidence": 1.0,
+    "elapsed_ms": 45.5
+  },
+  {
+    "agent": "advisor",
+    "input_keys": [
+      "statement",
+      "history",
+      "transactions"
+    ],
+    "output": {
+      "month": "2026-11",
+      "income": 2314.95,
+      "spent": 1758.54,
+      "net": 556.41,
+      "trend": {
+        "rows": 9,
+        "preview": [
+          {
+            "category": "Utilities & Services",
+            "this_month": "904.17",
+            "avg_prev_3m": "899.89",
+            "change_pct": "0.5"
+          },
+          {
+            "category": "Food & Dining",
+            "this_month": "351.25",
+            "avg_prev_3m": "320.33",
+            "change_pct": "9.7"
+          },
+          {
+            "category": "Shopping & Retail",
+            "this_month": "172.16",
+            "avg_prev_3m": "408.43",
+            "change_pct": "-57.8"
+          },
+          {
+            "category": "Transportation",
+            "this_month": "153.4",
+            "avg_prev_3m": "411.46",
+            "change_pct": "-62.7"
+          },
+          {
+            "category": "Government & Legal",
+            "this_month": "101.52",
+            "avg_prev_3m": "101.04",
+            "change_pct": "0.5"
+          }
+        ]
+      },
+      "anomalies": {
+        "rows": 3,
+        "preview": [
+          {
+            "index": "9",
+            "date": "2026-11-04",
+            "description": "AMAZON.CO.UK*8770",
+            "amount": "-137.6",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Shopping & Retail",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False",
+            "month": "2026-11",
+            "anomaly_score": "0.614",
+            "typical_for_category": "25.52"
+          },
+          {
+            "index": "10",
+            "date": "2026-11-04",
+            "description": "PRET A MANGER 6170",
+            "amount": "-38.32",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Food & Dining",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False",
+            "month": "2026-11",
+            "anomaly_score": "0.585",
+            "typical_for_category": "9.8"
+          },
+          {
+            "index": "58",
+            "date": "2026-11-25",
+            "description": "TFL TRAVEL CH",
+            "amount": "-28.29",
+            "duplicate_of": NaN,
+            "is_duplicate": "False",
+            "category": "Transportation",
+            "confidence": "1.0",
+            "source": "memory",
+            "needs_review": "False",
+            "month": "2026-11",
+            "anomaly_score": "0.596",
+            "typical_for_category": "4.7"
+          }
+        ]
+      },
+      "forecast_next_month": {
+        "Charity & Donations": 4.3,
+        "Entertainment & Recreation": 50.75,
+        "Financial Services": 8.43,
+        "Food & Dining": 297.45,
+        "Healthcare & Medical": 11.12,
+        "Shopping & Retail": 128.81,
+        "Transportation": 177.15
+      },
+      "forecast_total_discretionary": 678.01,
+      "scheduled_bills": {
+        "Government & Legal": 101.52,
+        "Utilities & Services": 904.17
+      },
+      "scheduled_bills_total": 1005.69,
+      "monthly_history": {
+        "rows": 24,
+        "preview": [
+          {
+            "month": "2024-12",
+            "Charity & Donations": "5.44",
+            "Entertainment & Recreation": "107.69",
+            "Financial Services": "16.41",
+            "Food & Dining": "396.92",
+            "Government & Legal": "96.0",
+            "Healthcare & Medical": "24.880000000000003",
+            "Shopping & Retail": "75.36",
+            "Transportation": "289.0",
+            "Utilities & Services": "855.0"
+          },
+          {
+            "month": "2025-01",
+            "Charity & Donations": "7.11",
+            "Entertainment & Recreation": "56.480000000000004",
+            "Financial Services": "6.63",
+            "Food & Dining": "303.02",
+            "Government & Legal": "96.24",
+            "Healthcare & Medical": "18.060000000000002",
+            "Shopping & Retail": "97.19",
+            "Transportation": "201.42",
+            "Utilities & Services": "857.14"
+          },
+          {
+            "month": "2025-02",
+            "Charity & Donations": "6.46",
+            "Entertainment & Recreation": "25.71",
+            "Financial Services": "5.94",
+            "Food & Dining": "451.39",
+            "Government & Legal": "96.48",
+            "Healthcare & Medical": "8.59",
+            "Shopping & Retail": "60.47",
+            "Transportation": "147.67",
+            "Utilities & Services": "859.27"
+          },
+          {
+            "month": "2025-03",
+            "Charity & Donations": "5.56",
+            "Entertainment & Recreation": "47.75",
+            "Financial Services": "2.49",
+            "Food & Dining": "363.79",
+            "Government & Legal": "96.72",
+            "Healthcare & Medical": "5.52",
+            "Shopping & Retail": "1202.37",
+            "Transportation": "199.82999999999998",
+            "Utilities & Services": "861.41"
+          },
+          {
+            "month": "2025-04",
+            "Charity & Donations": "0.0",
+            "Entertainment & Recreation": "217.54000000000002",
+            "Financial Services": "0.0",
+            "Food & Dining": "229.59",
+            "Government & Legal": "96.96",
+            "Healthcare & Medical": "0.0",
+            "Shopping & Retail": "610.9799999999999",
+            "Transportation": "270.09",
+            "Utilities & Services": "863.55"
+          }
+        ]
+      },
+      "typical_transactions": {
+        "rows": 1829,
+        "preview": [
+          {
+            "index": "0",
+            "date": "2024-12-01",
+            "description": "SAINSBURYS S/MKT 3008",
+            "amount": "-8.66",
+            "category": "Food & Dining"
+          },
+          {
+            "index": "1",
+            "date": "2024-12-01",
+            "description": "PRET A MANGER 7971",
+            "amount": "-7.68",
+            "category": "Food & Dining"
+          },
+          {
+            "index": "2",
+            "date": "2024-12-01",
+            "description": "NETFLIX.COM",
+            "amount": "-9.04",
+            "category": "Entertainment & Recreation"
+          },
+          {
+            "index": "4",
+            "date": "2024-12-02",
+            "description": "TFL TRAVEL CH",
+            "amount": "-1.9",
+            "category": "Transportation"
+          },
+          {
+            "index": "5",
+            "date": "2024-12-02",
+            "description": "TFL TRAVEL CH",
+            "amount": "-4.42",
+            "category": "Transportation"
+          }
+        ]
+      }
+    },
+    "confidence": null,
+    "elapsed_ms": 195.4
+  },
+  {
+    "agent": "analysis",
+    "input_keys": [
+      "statement",
+      "history",
+      "transactions"
+    ],
+    "output": {
+      "limits": {
+        "rows": 7,
+        "preview": [
+          {
+            "index": "0",
+            "category": "Food & Dining",
+            "limit": "380",
+            "spent": "351.25",
+            "used_pct": "92.4",
+            "status": "warning",
+            "forecast_next_month": "297.45",
+            "forecast_over_limit": "False",
+            "suggested_limit": "440",
+            "overspend_risk_next_month": "0.4"
+          },
+          {
+            "index": "1",
+            "category": "Transportation",
+            "limit": "170",
+            "spent": "153.4",
+            "used_pct": "90.2",
+            "status": "warning",
+            "forecast_next_month": "177.15",
+            "forecast_over_limit": "True",
+            "suggested_limit": "300",
+            "overspend_risk_next_month": "0.26"
+          },
+          {
+            "index": "2",
+            "category": "Shopping & Retail",
+            "limit": "150",
+            "spent": "172.16",
+            "used_pct": "114.8",
+            "status": "over",
+            "forecast_next_month": "128.81",
+            "forecast_over_limit": "False",
+            "suggested_limit": "325",
+            "overspend_risk_next_month": "0.61"
+          },
+          {
+            "index": "3",
+            "category": "Entertainment & Recreation",
+            "limit": "70",
+            "spent": "53.33",
+            "used_pct": "76.2",
+            "status": "ok",
+            "forecast_next_month": "50.75",
+            "forecast_over_limit": "False",
+            "suggested_limit": "90",
+            "overspend_risk_next_month": "0.44"
+          },
+          {
+            "index": "4",
+            "category": "Healthcare & Medical",
+            "limit": "40",
+            "spent": "22.71",
+            "used_pct": "56.8",
+            "status": "ok",
+            "forecast_next_month": "11.12",
+            "forecast_over_limit": "False",
+            "suggested_limit": "30",
+            "overspend_risk_next_month": "0.18"
+          }
+        ]
+      },
+      "alerts": [
+        {
+          "level": "low",
+          "category": "Food & Dining",
+          "message": "Food & Dining: 40% chance of going over the \u00a3380 limit in December (trained early-warning model)."
+        },
+        {
+          "level": "medium",
+          "category": "Food & Dining",
+          "message": "Food & Dining: 92% of the \u00a3380 limit used."
+        },
+        {
+          "level": "medium",
+          "category": "Transportation",
+          "message": "Transportation: 90% of the \u00a3170 limit used."
+        },
+        {
+          "level": "high",
+          "category": "Shopping & Retail",
+          "message": "Shopping & Retail: \u00a3172 spent vs \u00a3150 limit (115%)."
+        },
+        {
+          "level": "low",
+          "category": "Entertainment & Recreation",
+          "message": "Entertainment & Recreation: 44% chance of going over the \u00a370 limit in December (trained early-warning model)."
+        },
+        {
+          "level": "low",
+          "category": "Financial Services",
+          "message": "Financial Services: 34% chance of going over the \u00a330 limit in December (trained early-warning model)."
+        },
+        {
+          "level": "medium",
+          "category": "Utilities & Services",
+          "message": "Utilities & Services: 90% of the \u00a31,000 limit used."
+        },
+        {
+          "level": "medium",
+          "category": "Shopping & Retail",
+          "message": "Unusual: AMAZON.CO.UK*8770 \u00a3137.60 on 2026-11-04 (typical Shopping & Retail spend \u2248 \u00a326)."
+        }
+      ],
+      "goals": [
+        {
+          "name": "Emergency fund",
+          "target": 2000,
+          "saved": 850,
+          "deadline": "2027-06",
+          "remaining": 1150,
+          "months_left": 7,
+          "needed_per_month": 164.29,
+          "this_month_surplus": 556.41,
+          "on_track": true,
+          "progress_pct": 42.5
+        },
+        {
+          "name": "New laptop",
+          "target": 900,
+          "saved": 300,
+          "deadline": "2027-03",
+          "remaining": 600,
+          "months_left": 4,
+          "needed_per_month": 150.0,
+          "this_month_surplus": 556.41,
+          "on_track": true,
+          "progress_pct": 33.3
+        }
+      ],
+      "safe_to_spend_next_month": 316.96,
+      "safe_to_spend_breakdown": {
+        "expected_income": 2314.95,
+        "scheduled_bills": 1005.69,
+        "forecast_typical_spend": 678.01,
+        "goal_saving": 314.29
+      }
+    },
+    "confidence": null,
+    "elapsed_ms": 35.8
+  },
+  {
+    "agent": "budget",
+    "input_keys": [
+      "statement",
+      "history",
+      "transactions"
+    ],
+    "output": {
+      "advice": [
+        "Shopping & Retail is over its limit: \u00a3172 spent against \u00a3150.",
+        "Your typical Shopping & Retail spending suggests a realistic limit of about \u00a3325; either raise the limit or plan to cut back.",
+        "Review 'AMAZON.CO.UK*8770' (\u00a3137.60) \u2014 it is unusual for your Shopping & Retail spending. If it was a one-off, no action needed.",
+        "Review 'PRET A MANGER 6170' (\u00a338.32) \u2014 it is unusual for your Food & Dining spending. If it was a one-off, no action needed.",
+        "You're on track for Emergency fund (\u00a3850 of \u00a32,000).",
+        "You're on track for New laptop (\u00a3300 of \u00a3900).",
+        "After bills, typical spending and goal savings, about \u00a3317 is safe to spend next month."
+      ],
+      "facts": [
+        "Shopping & Retail is over its limit: \u00a3172 spent against \u00a3150.",
+        "Your typical Shopping & Retail spending suggests a realistic limit of about \u00a3325; either raise the limit or plan to cut back.",
+        "Review 'AMAZON.CO.UK*8770' (\u00a3137.60) \u2014 it is unusual for your Shopping & Retail spending. If it was a one-off, no action needed.",
+        "Review 'PRET A MANGER 6170' (\u00a338.32) \u2014 it is unusual for your Food & Dining spending. If it was a one-off, no action needed.",
+        "You're on track for Emergency fund (\u00a3850 of \u00a32,000).",
+        "You're on track for New laptop (\u00a3300 of \u00a3900).",
+        "After bills, typical spending and goal savings, about \u00a3317 is safe to spend next month."
+      ],
+      "evidence": {
+        "intent": "review_month",
+        "month": "2026-11",
+        "income": 2314.95,
+        "spent": 1758.54,
+        "net": 556.41,
+        "top_categories": [
+          {
+            "category": "Utilities & Services",
+            "this_month": 904.17,
+            "avg_prev_3m": 899.89,
+            "change_pct": 0.5
+          },
+          {
+            "category": "Food & Dining",
+            "this_month": 351.25,
+            "avg_prev_3m": 320.33,
+            "change_pct": 9.7
+          },
+          {
+            "category": "Shopping & Retail",
+            "this_month": 172.16,
+            "avg_prev_3m": 408.43,
+            "change_pct": -57.8
+          },
+          {
+            "category": "Transportation",
+            "this_month": 153.4,
+            "avg_prev_3m": 411.46,
+            "change_pct": -62.7
+          }
+        ],
+        "anomalies": [
+          {
+            "description": "AMAZON.CO.UK*8770",
+            "amount": 137.6,
+            "category": "Shopping & Retail"
+          },
+          {
+            "description": "PRET A MANGER 6170",
+            "amount": 38.32,
+            "category": "Food & Dining"
+          },
+          {
+            "description": "TFL TRAVEL CH",
+            "amount": 28.29,
+            "category": "Transportation"
+          }
+        ],
+        "forecast_next_month_discretionary": 678.01,
+        "alerts": [
+          "Food & Dining: 40% chance of going over the \u00a3380 limit in December (trained early-warning model).",
+          "Food & Dining: 92% of the \u00a3380 limit used.",
+          "Transportation: 90% of the \u00a3170 limit used.",
+          "Shopping & Retail: \u00a3172 spent vs \u00a3150 limit (115%).",
+          "Entertainment & Recreation: 44% chance of going over the \u00a370 limit in December (trained early-warning model).",
+          "Financial Services: 34% chance of going over the \u00a330 limit in December (trained early-warning model).",
+          "Utilities & Services: 90% of the \u00a31,000 limit used.",
+          "Unusual: AMAZON.CO.UK*8770 \u00a3137.60 on 2026-11-04 (typical Shopping & Retail spend \u2248 \u00a326)."
+        ],
+        "goals": [
+          {
+            "name": "Emergency fund",
+            "target": 2000,
+            "saved": 850,
+            "needed_per_month": 164.29,
+            "on_track": true
+          },
+          {
+            "name": "New laptop",
+            "target": 900,
+            "saved": 300,
+            "needed_per_month": 150.0,
+            "on_track": true
+          }
+        ],
+        "safe_to_spend_next_month": 316.96,
+        "limits": [
+          {
+            "category": "Food & Dining",
+            "limit": 380,
+            "spent": 351.25,
+            "used_pct": 92.4,
+            "status": "warning",
+            "suggested_limit": 440,
+            "overspend_risk_next_month": 0.4
+          },
+          {
+            "category": "Transportation",
+            "limit": 170,
+            "spent": 153.4,
+            "used_pct": 90.2,
+            "status": "warning",
+            "suggested_limit": 300,
+            "overspend_risk_next_month": 0.26
+          },
+          {
+            "category": "Shopping & Retail",
+            "limit": 150,
+            "spent": 172.16,
+            "used_pct": 114.8,
+            "status": "over",
+            "suggested_limit": 325,
+            "overspend_risk_next_month": 0.61
+          },
+          {
+            "category": "Entertainment & Recreation",
+            "limit": 70,
+            "spent": 53.33,
+            "used_pct": 76.2,
+            "status": "ok",
+            "suggested_limit": 90,
+            "overspend_risk_next_month": 0.44
+          },
+          {
+            "category": "Healthcare & Medical",
+            "limit": 40,
+            "spent": 22.71,
+            "used_pct": 56.8,
+            "status": "ok",
+            "suggested_limit": 30,
+            "overspend_risk_next_month": 0.18
+          },
+          {
+            "category": "Financial Services",
+            "limit": 30,
+            "spent": 0.0,
+            "used_pct": 0.0,
+            "status": "ok",
+            "suggested_limit": 20,
+            "overspend_risk_next_month": 0.34
+          },
+          {
+            "category": "Utilities & Services",
+            "limit": 1000,
+            "spent": 904.17,
+            "used_pct": 90.4,
+            "status": "warning",
+            "suggested_limit": 915,
+            "overspend_risk_next_month": 0.02
+          }
+        ],
+        "affordability": null
+      },
+      "generator": "local LLM, 0/7 rewrites passed checks",
+      "llm_seconds": 22.82,
+      "llm_rewrites": [
+        {
+          "fact": "Shopping & Retail is over its limit: \u00a3172 spent against \u00a3150.",
+          "rewrite": "Shopping & Retail has reached its budget; you've spent \u00a3172 but should have \u00a3150 instead.",
+          "accepted": false,
+          "reason": "dropped meaning-changing word: over"
+        },
+        {
+          "fact": "Your typical Shopping & Retail spending suggests a realistic limit of about \u00a3325; either raise the limit or plan to cut back.",
+          "rewrite": "Your typical shopping and retail spending indicates around \u00a3325, so either increase it or reduce your purchases accordingly.",
+          "accepted": false,
+          "reason": "meaning drifted (low word overlap)"
+        },
+        {
+          "fact": "Review 'AMAZON.CO.UK*8770' (\u00a3137.60) \u2014 it is unusual for your Shopping & Retail spending. If it was a one-off, no action needed.",
+          "rewrite": "Check out Amazon UK's 8770 (\u00a3137.60), which isn't typical for shopping and retail spending.",
+          "accepted": false,
+          "reason": "meaning drifted (low word overlap)"
+        },
+        {
+          "fact": "Review 'PRET A MANGER 6170' (\u00a338.32) \u2014 it is unusual for your Food & Dining spending. If it was a one-off, no action needed.",
+          "rewrite": "Check out PRET A MANGER 6170 (\u00a338.32): It's unusual for your food and dining expenses to be this high.",
+          "accepted": false,
+          "reason": "meaning drifted (low word overlap)"
+        },
+        {
+          "fact": "You're on track for Emergency fund (\u00a3850 of \u00a32,000).",
+          "rewrite": "Congratulations! You've saved up enough to build an emergency fund of \u00a3850.",
+          "accepted": false,
+          "reason": "numbers changed"
+        },
+        {
+          "fact": "You're on track for New laptop (\u00a3300 of \u00a3900).",
+          "rewrite": "Congratulations! You're on track for a new laptop at \u00a3300.",
+          "accepted": false,
+          "reason": "numbers changed"
+        },
+        {
+          "fact": "After bills, typical spending and goal savings, about \u00a3317 is safe to spend next month.",
+          "rewrite": "Next month, you can safely allocate around \u00a3317 towards your bills, savings, and goals.",
+          "accepted": false,
+          "reason": "meaning drifted (low word overlap)"
+        }
+      ],
+      "llm_accepted": 0,
+      "llm_rejected": 7,
+      "llm_faithful": true
+    },
+    "confidence": null,
+    "elapsed_ms": 25654.7
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "categorisation_last_6_months": {
+    "keywords_only": {
+      "accuracy": 0.8373,
+      "macro_f1": 0.6944
+    },
+    "trained_model_only (no memory)": {
+      "accuracy": 0.6617,
+      "macro_f1": 0.6161
+    },
+    "full_agent (model + memory)": {
+      "accuracy": 0.9957,
+      "macro_f1": 0.9987
+    }
+  },
+  "deduplication": {
+    "overstated_spend_without_dedup_gbp": 111.92,
+    "overstated_spend_with_agent_gbp": 0.0,
+    "duplicates_in_period": 7
+  },
+  "forecasting": {
+    "with_anomaly_screening": {
+      "monthly_MAPE_pct_vs_typical_spend": 18.1
+    },
+    "without_anomaly_screening": {
+      "monthly_MAPE_pct_vs_typical_spend": 104.8
+    }
+  }
+}
