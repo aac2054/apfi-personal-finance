@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/
+data/processed/
+data/apfi.db
+models/llm/
+_to_delete/
+.ipynb_checkpoints/
+.DS_Store
