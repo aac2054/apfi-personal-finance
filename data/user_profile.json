@@ -1,0 +1,28 @@
+{
+  "user_id": "demo-student",
+  "name": "Demo user (synthetic)",
+  "currency": "GBP",
+  "limits": {
+    "Food & Dining": 380,
+    "Transportation": 170,
+    "Shopping & Retail": 150,
+    "Entertainment & Recreation": 70,
+    "Healthcare & Medical": 40,
+    "Financial Services": 30,
+    "Utilities & Services": 1000
+  },
+  "goals": [
+    {
+      "name": "Emergency fund",
+      "target": 2000,
+      "saved": 850,
+      "deadline": "2027-06"
+    },
+    {
+      "name": "New laptop",
+      "target": 900,
+      "saved": 300,
+      "deadline": "2027-03"
+    }
+  ]
+}
